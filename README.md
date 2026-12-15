@@ -1,5 +1,9 @@
 # 🍇 Terroir — Interactive Winemaking Simulator
 
+[**Open Terroir**](https://swetlana-ai.github.io/terroir-vineyard/)
+
+![Terroir preview](https://raw.githubusercontent.com/Swetlana-AI/Swetlana-AI/main/previews/terroir.png)
+
 **Explore the science of wine, from vineyard to glass.**
 
 Terroir is a free, browser-based winemaking simulator and educational wine game. Experiment with grape varieties, climate, rainfall, harvest timing, fermentation and maturation, and discover how each decision influences wine color, acidity, sweetness, tannins, body and aromas.
@@ -38,7 +42,7 @@ Designed as an interactive vineyard laboratory, Terroir makes wine education, vi
 
 ## Getting started
 
-Download or clone this repository and open `vineyard.html` in a modern web browser.
+Download or clone this repository and open `index.html` in a modern web browser.
 
 You can also serve the project locally using Python:
 
@@ -46,14 +50,13 @@ You can also serve the project locally using Python:
 python3 -m http.server 8000
 ```
 
-Then visit [http://localhost:8000/vineyard.html](http://localhost:8000/vineyard.html).
+Then visit [http://localhost:8000/index.html](http://localhost:8000/index.html).
 
 ### Deploy with GitHub Pages
 
-1. Upload `vineyard.html` to your GitHub repository.
-2. Rename it to `index.html` if you want the simulator to open at the site's root URL.
-3. Go to **Settings → Pages** and enable deployment from your main branch.
-4. Open the published GitHub Pages URL.
+1. Upload `index.html` to the root of your GitHub repository.
+2. Go to **Settings → Pages** and enable deployment from your main branch.
+3. Open the published GitHub Pages URL.
 
 ## Technology
 
